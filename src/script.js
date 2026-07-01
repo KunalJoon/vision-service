@@ -1,0 +1,1 @@
+async function analyze(){const r=await fetch('/api/analyze-image',{method:'POST'});const d=await r.json();document.getElementById('result').textContent=JSON.stringify(d,null,2);}
